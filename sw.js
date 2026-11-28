@@ -1,4 +1,4 @@
-const CACHE = "edike-v1";
+const CACHE = "edike-v2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -10,11 +10,11 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  if (req.url.includes("data/content.json")) { // δίκτυο πρώτα, cache ως εφεδρεία
-    e.respondWith(fetch(req).then(r => { const cp = r.clone(); caches.open(CACHE).then(c => c.put(req, cp)); return r; }).catch(() => caches.match(req)));
-    return;
-  }
-  e.respondWith(caches.match(req).then(r => r || fetch(req)));
+  // δίκτυο πρώτα (ώστε οι ενημερώσεις να φτάνουν αμέσως), cache ως εφεδρεία εκτός σύνδεσης
+  e.respondWith(fetch(req).then(r => {
+    if (r.ok) { const cp = r.clone(); caches.open(CACHE).then(c => c.put(req, cp)); }
+    return r;
+  }).catch(() => caches.match(req).then(r => r || caches.match("index.html"))));
 });
 self.addEventListener("notificationclick", e => {
   e.notification.close();

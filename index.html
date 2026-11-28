@@ -12,6 +12,8 @@
 </head>
 <body>
 <header class="top">
+  <div class="left">
+  <button id="menuBtn" class="icon-btn" aria-label="Μενού" aria-haspopup="true" aria-expanded="false" aria-controls="menu">☰<span class="dot" hidden></span></button>
   <div class="brand">
     <img id="logo" src="logo.jpg" alt="Ε.Δι.Κ.Ε. – Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας" hidden>
     <div id="wm">
@@ -19,19 +21,20 @@
       <div class="sub">Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας</div>
     </div>
   </div>
+  </div>
   <button id="bell" class="icon-btn" aria-label="Ειδοποιήσεις" title="Ειδοποιήσεις">🔔</button>
 </header>
 <div class="ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 
+<nav class="tabs" id="menu" aria-label="Ενότητες" hidden>
+  <button role="menuitem" data-tab="news">Νέα<span class="dot" hidden></span></button>
+  <button role="menuitem" data-tab="articles">Άρθρα<span class="dot" hidden></span></button>
+  <button role="menuitem" data-tab="events">Εκδηλώσεις<span class="dot" hidden></span></button>
+  <button role="menuitem" data-tab="tools">Εργαλεία</button>
+  <button role="menuitem" data-tab="saved">Αποθηκευμένα</button>
+</nav>
 <main id="view" tabindex="-1" aria-live="polite"></main>
 
-<nav class="tabs" role="tablist" aria-label="Ενότητες">
-  <button role="tab" data-tab="news">Νέα<span class="dot" hidden></span></button>
-  <button role="tab" data-tab="articles">Άρθρα<span class="dot" hidden></span></button>
-  <button role="tab" data-tab="events">Εκδηλώσεις<span class="dot" hidden></span></button>
-  <button role="tab" data-tab="tools">Εργαλεία</button>
-  <button role="tab" data-tab="saved">Αποθηκευμένα</button>
-</nav>
 <div id="toast" role="status" hidden></div>
 <script src="app.js"></script>
 </body>

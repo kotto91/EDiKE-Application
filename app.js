@@ -275,6 +275,8 @@ function render() {
     const dot = b.querySelector(".dot");
     if (dot) dot.hidden = on || !(state.fresh[b.dataset.tab] || []).length;
   });
+  const anyFresh = ["news", "articles", "events"].some(k => state.tab !== k && (state.fresh[k] || []).length);
+  document.querySelector("#menuBtn .dot").hidden = !anyFresh;
   updateBell();
   if (keepSearch) { const s = document.querySelector("input[type=search]"); if (s) s.focus(); }
 }
@@ -282,6 +284,7 @@ function render() {
 function setTab(t) {
   const prev = state.tab;
   state.tab = t; store.set("tab", t);
+  closeMenu();
   render();
   markSeen(t);
   window.scrollTo(0, 0);
@@ -331,6 +334,16 @@ function toast(msg) {
 }
 
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab)));
+/* αναδιπλούμενο μενού πάνω αριστερά */
+function closeMenu() { document.getElementById("menu").hidden = true; document.getElementById("menuBtn").setAttribute("aria-expanded", "false"); }
+function toggleMenu() {
+  const m = document.getElementById("menu");
+  m.hidden = !m.hidden;
+  document.getElementById("menuBtn").setAttribute("aria-expanded", String(!m.hidden));
+}
+document.getElementById("menuBtn").addEventListener("click", e => { e.stopPropagation(); toggleMenu(); });
+document.addEventListener("click", e => { if (!e.target.closest("#menu")) closeMenu(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
 document.getElementById("bell").addEventListener("click", toggleNotifications);
 window.addEventListener("hashchange", () => { const t = location.hash.slice(1); if (["news", "articles", "events", "tools", "saved"].includes(t) && t !== state.tab) setTab(t); });
 { const t = location.hash.slice(1); if (["news", "articles", "events", "tools", "saved"].includes(t)) state.tab = t; }

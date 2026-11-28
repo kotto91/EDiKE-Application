@@ -7,7 +7,7 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:76px}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:32px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:720px;margin:0 auto;padding:14px 16px 10px}
 .wordmark{font-weight:800;font-size:26px;letter-spacing:.5px;color:var(--teal);line-height:1}
 .sub{color:var(--orange);font-weight:600;font-size:12.5px;margin-top:3px}
@@ -41,11 +41,16 @@ input[type=search]{width:100%;font:inherit;padding:10px 14px;border-radius:12px;
 .month{font-weight:700;color:var(--teal);margin:16px 0 8px;text-transform:capitalize}
 .empty,.note{color:var(--muted);text-align:center;padding:24px 8px}
 .note{font-size:12.5px;padding:8px 0;text-align:left}
-.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.tabs button{flex:1;position:relative;font:inherit;font-size:12px;border:0;background:none;color:var(--muted);padding:14px 2px;cursor:pointer}
-.tabs button[aria-selected=true]{color:var(--teal);font-weight:700;box-shadow:inset 0 3px 0 var(--orange)}
-.dot{position:absolute;top:8px;right:calc(50% - 30px);width:9px;height:9px;border-radius:50%;background:var(--orange)}
-#toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%);background:#1d2b2e;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;max-width:90%;z-index:5}
+.left{display:flex;align-items:center;gap:12px;min-width:0}
+#menuBtn{position:relative;flex:none;font-size:20px;line-height:1}
+.tabs{position:fixed;top:66px;left:12px;width:min(270px,82vw);display:flex;flex-direction:column;gap:2px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:20}
+.tabs[hidden]{display:none}
+.tabs button{position:relative;text-align:left;font:inherit;font-size:15.5px;border:0;background:none;color:var(--ink);padding:12px 14px;border-radius:10px;cursor:pointer}
+.tabs button:hover{background:color-mix(in srgb,var(--teal) 12%,transparent)}
+.tabs button[aria-selected=true]{color:var(--teal);font-weight:700;background:color-mix(in srgb,var(--teal) 14%,transparent);box-shadow:inset 4px 0 0 var(--orange)}
+.dot{position:absolute;top:50%;right:12px;transform:translateY(-50%);width:9px;height:9px;border-radius:50%;background:var(--orange)}
+#menuBtn .dot{top:6px;right:6px;transform:none}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2b2e;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;max-width:90%;z-index:5}
 a{color:var(--blue)}
 @media (prefers-color-scheme:dark){a{color:var(--sky)}}
 
