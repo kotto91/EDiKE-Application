@@ -1,0 +1,304 @@
+{
+  "updatedAt": "2026-11-28T00:00:00Z",
+  "excludedPmids": [
+    "42811181",
+    "43008640",
+    "43045182"
+  ],
+  "news": [
+    {
+      "id": "2366",
+      "date": "2026-03-14",
+      "title": "Χαιρετισμός στο 33ο Συνέδριο του Πανελληνίου Συλλόγου Φυσικοθεραπευτών 2026",
+      "excerpt": "Το Ε.Δι.Κ.Ε., μέσω της κας Παναγιώτας Γεωργίου και μελών του ΔΣ, ευχήθηκε καλή επιτυχία στις εργασίες του 33ου Συνεδρίου …",
+      "link": "https://ffngr.eu/%cf%87%ce%b1%ce%b9%cf%81%ce%b5%cf%84%ce%b9%cf%83%ce%bc%cf%8c%cf%82-%cf%83%cf%84%ce%bf-33%ce%bf-%cf%83%cf%85%ce%bd%ce%ad%ce%b4%cf%81%ce%b9%ce%bf-%cf%84%ce%bf%cf%85-%cf%80%ce%b1%ce%bd%ce%bd%ce%b5%ce%bb/"
+    },
+    {
+      "id": "2326",
+      "date": "2026-01-26",
+      "title": "Η Μαρία Πανουργιά διευθύντρια στο NHFD",
+      "excerpt": "Με ιδιαίτερη χαρά παρουσιάζουμε το μέλος του Διοικητικού Συμβουλίου του Ελληνικού Δικτύου Καταγμάτων …",
+      "link": "https://ffngr.eu/%ce%b7-%ce%bc%ce%b1%cf%81%ce%af%ce%b1-%cf%80%ce%b1%ce%bd%ce%bf%cf%85%cf%81%ce%b3%ce%b9%ce%ac-%cf%83%cf%84%ce%bf-nhfd/"
+    },
+    {
+      "id": "1840",
+      "date": "2024-12-17",
+      "title": "Βραβείο David Marsh Regionalization Award του FFN Global",
+      "excerpt": "Το Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας (Ε.Δι.Κ.Ε.) τιμήθηκε με το βραβείο …",
+      "link": "https://ffngr.eu/%ce%b2%cf%81%ce%b1%ce%b2%ce%b5%ce%af%ce%bf-david-marsh-regionalization-award-%cf%84%ce%bf%cf%85-ffn-global/"
+    },
+    {
+      "id": "1830",
+      "date": "2024-12-17",
+      "title": "Άρθρο “Ένα δισ. ευρώ στοιχίζουν στο ΕΣΥ τα κατάγματα” – Καθημερινή",
+      "excerpt": "Το άρθρο στην Καθημερινή με τίτλο «Ένα δισ. ευρώ στοιχίζουν στο ΕΣΥ τα κατάγματα» …",
+      "link": "https://ffngr.eu/%ce%ac%cf%81%ce%b8%cf%81%ce%bf-%ce%b5%ce%bd%ce%b1-%ce%b4%ce%b9%cf%83-%ce%b5%cf%85%cf%81%cf%8e-%cf%83%cf%84%ce%bf%ce%b9%cf%87%ce%af%ce%b6%ce%bf%cf%85%ce%bd-%cf%83%cf%84%ce%bf-%ce%b5%cf%83%cf%85/"
+    }
+  ],
+  "articles": [
+    {
+      "id": "43049319",
+      "date": "2026-11-18",
+      "year": "2026",
+      "title": "A value-driven care approach to improving time to operation for patients with low-impact geriatric hip fractures.",
+      "authors": [
+        "Loh, C. J. L.",
+        "Wen Jia, T.",
+        "Yeo, J. X.",
+        "Howe, T. S.",
+        "Monica Tan Pyi Phyo Kywe",
+        "Chai, D. S. C.",
+        "Koh, J. S. B.",
+        "Bin Abdullah, H. R."
+      ],
+      "journal": "NEJM Catalyst Innovations in Care Delivery",
+      "volume": "7",
+      "issue": "12",
+      "pages": "CAT260010",
+      "doi": "10.1056/CAT.26.0010",
+      "topic": "ortho",
+      "gist": "Πολυεπιστημονική παρέμβαση σε νοσοκομείο της Σιγκαπούρης αύξησε το ποσοστό χειρουργείου εντός 48 ωρών από 38,9% σε 68,4% και μείωσε τη διάμεση νοσηλεία από 11 σε 7 ημέρες, χωρίς αύξηση επιπλοκών."
+    },
+    {
+      "id": "43042171",
+      "date": "2026-11-16",
+      "year": "2026",
+      "title": "Perioperative antiplatelet use is not associated with increased risk of mortality among older adults undergoing operative hip fracture repair.",
+      "authors": [
+        "Akodu, M.",
+        "Rajesh, D.",
+        "Steele, A.",
+        "Aung, N.",
+        "Zhang, C.",
+        "McTague, M.",
+        "DesRoches, C.",
+        "Wixted, J.",
+        "Agarwal-Harding, K.",
+        "Appleton, P.",
+        "Rodriguez, E.",
+        "Olveczky, D.",
+        "Chahal, K."
+      ],
+      "journal": "OTA International",
+      "volume": "9",
+      "issue": "4",
+      "pages": "e538",
+      "doi": "10.1097/OI9.0000000000000538",
+      "topic": "ortho",
+      "gist": "Σε 965 ασθενείς ≥65 ετών, τα αντιαιμοπεταλιακά δεν συσχετίστηκαν με αυξημένη θνητότητα μετά από χειρουργείο κατάγματος ισχίου, αλλά με περισσότερες μεταγγίσεις και επανεισαγωγές εντός 30 ημερών."
+    },
+    {
+      "id": "43014229",
+      "date": "2026-11-06",
+      "year": "2026",
+      "title": "Comparative mortality of pelvic ring fractures vs. hip fractures in adults ≥55 years: A propensity-matched cohort study.",
+      "authors": [
+        "Sabat, L.",
+        "Johnson, M.",
+        "Pasha, M.",
+        "Perdue, P.",
+        "Zuelzer, D."
+      ],
+      "journal": "Injury",
+      "volume": "57",
+      "issue": "12",
+      "pages": "113898",
+      "doi": "10.1016/j.injury.2026.113898",
+      "topic": "ortho",
+      "gist": "Η θνητότητα 1 έτους ήταν υψηλότερη μετά από κάταγμα ισχίου απ' ό,τι μετά από κάταγμα πυελικού δακτυλίου, όμως η 30ήμερη θνητότητα ήταν υψηλότερη μετά από χειρουργημένο πυελικό κάταγμα (3,11% vs 2,49%)."
+    },
+    {
+      "id": "42981909",
+      "date": "2026-11-03",
+      "year": "2026",
+      "title": "Impact of sarcopenic obesity phenotype on long-term survival in geriatric trauma: A nationwide cohort study using weight-adjusted waist index.",
+      "authors": [
+        "Kim, H. G.",
+        "Ju, U. C.",
+        "Kim, J. Y.",
+        "Jung, E."
+      ],
+      "journal": "Injury",
+      "volume": "57",
+      "issue": "12",
+      "pages": "113848",
+      "doi": "10.1016/j.injury.2026.113848",
+      "topic": "risk",
+      "gist": "Ο δείκτης WWI (υποκατάστατο σαρκοπενικής παχυσαρκίας) προέβλεψε τη μακροχρόνια θνητότητα ηλικιωμένων με βαριά κάκωση καλύτερα από το BMI (HR 1,72 για την υψηλότερη τριτημόρια)."
+    },
+    {
+      "id": "42946582",
+      "date": "2026-10-28",
+      "year": "2027",
+      "title": "HipSAFE: Detecting hip fractures on ultrasound imaging using deep learning in a porcine cadaveric model.",
+      "authors": [
+        "Yee, N. J.",
+        "Soenjaya, Y.",
+        "Kates Rose, N.",
+        "Atinga, A.",
+        "Démoré, C.",
+        "Halai, M.",
+        "Whyne, C.",
+        "Hardisty, M."
+      ],
+      "journal": "Ultrasound in Medicine & Biology",
+      "volume": "53",
+      "issue": "1",
+      "pages": "237–245",
+      "doi": "10.1016/j.ultrasmedbio.2026.09.023",
+      "topic": "risk",
+      "gist": "Προκλινική μελέτη σε πτωματικό μοντέλο χοίρου: εργαλείο βαθιάς μάθησης αναγνώρισε κατάγματα ισχίου στο υπερηχογράφημα με F1 0,944. Δεν έχει δοκιμαστεί σε ανθρώπους."
+    },
+    {
+      "id": "42832940",
+      "date": "2026-09-30",
+      "year": "2027",
+      "title": "Fragility fracture risk prediction through the integration of artificial intelligence and radiofrequency echographic multi spectrometry (REMS) technology.",
+      "authors": [
+        "Peluso, G.",
+        "Conversano, F.",
+        "Bellone, M.",
+        "Lombardi, F. A.",
+        "Pisani, P.",
+        "Epicoco, I.",
+        "Cafaro, M.",
+        "Casciaro, S."
+      ],
+      "journal": "Computer Methods and Programs in Biomedicine",
+      "volume": "288",
+      "issue": "",
+      "pages": "109655",
+      "doi": "10.1016/j.cmpb.2026.109655",
+      "topic": "risk",
+      "gist": "Μοντέλο βαθιάς μάθησης σε δεδομένα υπερήχων REMS (3.510 συμμετέχοντες) διέκρινε άτομα σε κίνδυνο κατάγματος με περίπου 80% ευαισθησία και ειδικότητα."
+    },
+    {
+      "id": "42800124",
+      "date": "2026-09-23",
+      "year": "2027",
+      "title": "Population-based appendicular skeletal muscle mass equation: Weak association between predicted and bioimpedance-derived changes during stroke and hip-fracture rehabilitation.",
+      "authors": [
+        "Yoshimura, Y.",
+        "Hikuma, M.",
+        "Matsumoto, A.",
+        "Akasaki, S.",
+        "Yoneda, K.",
+        "Nagano, F."
+      ],
+      "journal": "Archives of Gerontology and Geriatrics",
+      "volume": "152",
+      "issue": "",
+      "pages": "106423",
+      "doi": "10.1016/j.archger.2026.106423",
+      "topic": "rehab",
+      "gist": "Σε ασθενείς αποκατάστασης μετά από ΑΕΕ (n=554) και κάταγμα ισχίου (n=296), οι αλλαγές μυϊκής μάζας από εξίσωση πρόβλεψης συσχετίστηκαν ασθενώς με τη βιοεμπέδηση (r≈0,2)."
+    },
+    {
+      "id": "43039515",
+      "date": "2026-09-21",
+      "year": "2027",
+      "title": "Emergency department management of geriatric trauma and falls.",
+      "authors": [
+        "Perelman, S. E.",
+        "Selman, K.",
+        "Liu, S. W."
+      ],
+      "journal": "Emergency Medicine Clinics of North America",
+      "volume": "45",
+      "issue": "1",
+      "pages": "179–194",
+      "doi": "10.1016/j.emc.2026.07.005",
+      "topic": "ortho",
+      "gist": "Ανασκόπηση: η ευθραυστότητα προβλέπει τα αποτελέσματα καλύτερα από την ηλικία· οφέλη από ολιστική γηριατρική εκτίμηση, πολυεπιστημονική φροντίδα και ειδικά μονοπάτια γηριατρικής κάκωσης στα ΤΕΠ."
+    },
+    {
+      "id": "43039512",
+      "date": "2026-09-21",
+      "year": "2027",
+      "title": "Nerve blocks for traumatic injuries.",
+      "authors": [
+        "Chilstrom, M.",
+        "Nagdev, A.",
+        "Yetter, E."
+      ],
+      "journal": "Emergency Medicine Clinics of North America",
+      "volume": "45",
+      "issue": "1",
+      "pages": "141–162",
+      "doi": "10.1016/j.emc.2026.07.010",
+      "topic": "pain",
+      "gist": "Ανασκόπηση: οι υπερηχοκαθοδηγούμενοι αποκλεισμοί νεύρων (π.χ. περιτονίας λαγονίου σε κάταγμα ισχίου) δίνουν αναλγησία με λιγότερα οπιοειδή και μειώνουν τον κίνδυνο παραληρήματος."
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-ortho-1",
+      "date": "2026-12-12",
+      "group": "Νοσηλευτική Ορθογηριατρική",
+      "title": "Διαδικτυακό σεμινάριο ομάδας Νοσηλευτικής Ορθογηριατρικής",
+      "link": "https://ffngr.eu/"
+    },
+    {
+      "id": "ev-rehab-1",
+      "date": "2027-01-16",
+      "group": "Αποκατάσταση",
+      "title": "Διαδικτυακό σεμινάριο ομάδας Αποκατάστασης",
+      "link": "https://ffngr.eu/"
+    },
+    {
+      "id": "ev-ortho-2",
+      "date": "2027-02-13",
+      "group": "Νοσηλευτική Ορθογηριατρική",
+      "title": "Διαδικτυακό σεμινάριο ομάδας Νοσηλευτικής Ορθογηριατρικής",
+      "link": "https://ffngr.eu/"
+    },
+    {
+      "id": "ev-rehab-2",
+      "date": "2027-03-20",
+      "group": "Αποκατάσταση",
+      "title": "Διαδικτυακό σεμινάριο ομάδας Αποκατάστασης",
+      "link": "https://ffngr.eu/"
+    },
+    {
+      "id": "ev-ortho-3",
+      "date": "2027-04-10",
+      "group": "Νοσηλευτική Ορθογηριατρική",
+      "title": "Διαδικτυακό σεμινάριο ομάδας Νοσηλευτικής Ορθογηριατρικής",
+      "link": "https://ffngr.eu/"
+    },
+    {
+      "id": "ev-rehab-3",
+      "date": "2027-05-15",
+      "group": "Αποκατάσταση",
+      "title": "Διαδικτυακό σεμινάριο ομάδας Αποκατάστασης",
+      "link": "https://ffngr.eu/"
+    }
+  ],
+  "tools": [
+    {
+      "id": "t-4at",
+      "name": "4AT – Διαλογή για παραλήρημα",
+      "desc": "Γρήγορη διαλογή για παραλήρημα και γνωστική έκπτωση (διαδραστικό σκορ).",
+      "link": "https://www.the4at.com/",
+      "interactive": "4at"
+    },
+    {
+      "id": "t-frax",
+      "name": "FRAX – Εκτίμηση κινδύνου κατάγματος",
+      "desc": "Επίσημο εργαλείο υπολογισμού 10ετούς κινδύνου κατάγματος (ηλικίες 40–90).",
+      "link": "https://frax.shef.ac.uk/FRAX/"
+    },
+    {
+      "id": "t-cfs",
+      "name": "Clinical Frailty Scale (Rockwood)",
+      "desc": "Κλίμακα ευθραυστότητας. Η χρήση απαιτεί αίτηση άδειας από τους δημιουργούς.",
+      "link": "https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html"
+    },
+    {
+      "id": "t-toolkit",
+      "name": "FFN Clinical Toolkit",
+      "desc": "Κλινικός οδηγός του Fragility Fracture Network (αγγλικά).",
+      "link": "https://www.nzdoctor.co.nz/sites/default/files/2021-06/FFN%20Clinical%20Toolkit.pdf"
+    }
+  ]
+}

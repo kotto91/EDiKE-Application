@@ -1,0 +1,57 @@
+:root{
+  --teal:#3F7078; --orange:#EB712C; --yellow:#F0AE4F; --green:#6BB0A8; --sky:#8DAEDE; --blue:#0F5DAD;
+  --bg:#f6f8f8; --card:#fff; --ink:#1d2b2e; --muted:#5d6f73; --line:#dde5e6;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121a1c;--card:#1b2629;--ink:#e8efef;--muted:#9bb0b4;--line:#2a393d;--teal:#6BB0A8}
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:76px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:720px;margin:0 auto;padding:14px 16px 10px}
+.wordmark{font-weight:800;font-size:26px;letter-spacing:.5px;color:var(--teal);line-height:1}
+.sub{color:var(--orange);font-weight:600;font-size:12.5px;margin-top:3px}
+#logo{display:block;height:58px;width:auto;max-width:100%;border-radius:6px}
+#logo[hidden]{display:none}
+.ribbon{display:flex;height:5px}
+.ribbon i{flex:1}
+.ribbon i:nth-child(1){background:#3F7078}.ribbon i:nth-child(2){background:var(--orange)}
+.ribbon i:nth-child(3){background:var(--yellow)}.ribbon i:nth-child(4){background:var(--green)}
+.ribbon i:nth-child(5){background:var(--blue)}
+.icon-btn{border:1px solid var(--line);background:var(--card);border-radius:50%;width:42px;height:42px;font-size:18px;cursor:pointer}
+.icon-btn.on{border-color:var(--green);box-shadow:0 0 0 2px var(--green) inset}
+main{max-width:720px;margin:0 auto;padding:14px 16px;outline:none}
+h2{font-size:18px;margin:6px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;margin-bottom:12px}
+.card h3{font-size:16.5px;line-height:1.35;margin:4px 0 6px}
+.meta{color:var(--muted);font-size:13px}
+.gist{margin:8px 0 6px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.btn{font:inherit;font-size:13.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{border-color:var(--teal)}
+.btn.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn.fav.on{background:var(--yellow);border-color:var(--yellow);color:#1d2b2e}
+.chip{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px}
+.chips::-webkit-scrollbar{display:none}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--orange);color:#fff;margin-right:6px;vertical-align:middle}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--green) 25%,transparent);color:var(--ink);margin-right:6px}
+input[type=search]{width:100%;font:inherit;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:10px}
+.month{font-weight:700;color:var(--teal);margin:16px 0 8px;text-transform:capitalize}
+.empty,.note{color:var(--muted);text-align:center;padding:24px 8px}
+.note{font-size:12.5px;padding:8px 0;text-align:left}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs button{flex:1;position:relative;font:inherit;font-size:12px;border:0;background:none;color:var(--muted);padding:14px 2px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--teal);font-weight:700;box-shadow:inset 0 3px 0 var(--orange)}
+.dot{position:absolute;top:8px;right:calc(50% - 30px);width:9px;height:9px;border-radius:50%;background:var(--orange)}
+#toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%);background:#1d2b2e;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;max-width:90%;z-index:5}
+a{color:var(--blue)}
+@media (prefers-color-scheme:dark){a{color:var(--sky)}}
+
+fieldset.q{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:8px 12px}
+fieldset.q legend{font-weight:700;font-size:14px;padding:0 6px}
+label.opt{display:flex;gap:8px;align-items:flex-start;padding:5px 0;font-size:14.5px}
+.result{margin-top:10px;padding:12px;border-radius:12px;font-weight:600;background:color-mix(in srgb,var(--yellow) 30%,transparent)}
+.result.high{background:color-mix(in srgb,var(--orange) 35%,transparent)}
+.result.low{background:color-mix(in srgb,var(--green) 30%,transparent)}

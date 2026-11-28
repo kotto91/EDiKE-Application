@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ε.Δι.Κ.Ε. – Ενημέρωση επαγγελματιών υγείας</title>
+<meta name="theme-color" content="#3F7078">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img id="logo" src="logo.jpg" alt="Ε.Δι.Κ.Ε. – Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας" hidden>
+    <div id="wm">
+      <div class="wordmark">Ε.Δι.Κ.Ε.</div>
+      <div class="sub">Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας</div>
+    </div>
+  </div>
+  <button id="bell" class="icon-btn" aria-label="Ειδοποιήσεις" title="Ειδοποιήσεις">🔔</button>
+</header>
+<div class="ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<main id="view" tabindex="-1" aria-live="polite"></main>
+
+<nav class="tabs" role="tablist" aria-label="Ενότητες">
+  <button role="tab" data-tab="news">Νέα<span class="dot" hidden></span></button>
+  <button role="tab" data-tab="articles">Άρθρα<span class="dot" hidden></span></button>
+  <button role="tab" data-tab="events">Εκδηλώσεις<span class="dot" hidden></span></button>
+  <button role="tab" data-tab="tools">Εργαλεία</button>
+  <button role="tab" data-tab="saved">Αποθηκευμένα</button>
+</nav>
+<div id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
