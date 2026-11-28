@@ -11,7 +11,7 @@ body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;backgrou
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:720px;margin:0 auto;padding:14px 16px 10px}
 .wordmark{font-weight:800;font-size:26px;letter-spacing:.5px;color:var(--teal);line-height:1}
 .sub{color:var(--orange);font-weight:600;font-size:12.5px;margin-top:3px}
-#logo{display:block;height:58px;width:auto;max-width:100%;border-radius:6px}
+#logo{display:block;height:52px;width:auto;max-width:100%;background:#fff;padding:3px 8px;border-radius:8px}
 #logo[hidden]{display:none}
 .ribbon{display:flex;height:5px}
 .ribbon i{flex:1}
