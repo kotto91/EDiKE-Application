@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:56:30.502Z",
+  "updatedAt": "2026-12-16T15:50:28.835Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -951,6 +951,23 @@
       "issue": "12",
       "pages": "113844",
       "doi": "10.1016/j.injury.2026.113844",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43192353",
+      "date": "2026-12-16",
+      "year": "2026",
+      "title": "Developed for the community, tested in the ward: Population-based muscle-mass equations and the question of setting.",
+      "authors": [
+        "Lai, H. Y.",
+        "Hsiao, F. Y."
+      ],
+      "journal": "Archives of gerontology and geriatrics",
+      "volume": "154",
+      "issue": "",
+      "pages": "106509",
+      "doi": "10.1016/j.archger.2026.106509",
       "topic": "ortho",
       "auto": true
     },
