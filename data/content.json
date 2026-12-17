@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:50:28.835Z",
+  "updatedAt": "2026-12-17T11:28:23.467Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -198,6 +198,28 @@
       "issue": "1",
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43198608",
+      "date": "2026-12-17",
+      "year": "2026",
+      "title": "Does the introduction of a dedicated orthopaedic Frailty Admission and Discharge Unit reduce emergency department waiting times and improve patient outcomes?",
+      "authors": [
+        "Nightingale, J.",
+        "Soopramanien, J.",
+        "Wakefield, A.",
+        "Coughlin, T. A.",
+        "Mulvaney, E.",
+        "Taylor, L. A.",
+        "Ollivere, B. J."
+      ],
+      "journal": "Bone & joint open",
+      "volume": "7",
+      "issue": "12",
+      "pages": "1671-1679",
+      "doi": "10.1302/2633-1462.712.BJO-2026-0200.R1",
       "topic": "ortho",
       "auto": true
     },
@@ -1009,6 +1031,31 @@
       "issue": "12",
       "pages": "3366-3374",
       "doi": "10.12669/pjms.42.12.16378",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43144584",
+      "date": "2026-11-30",
+      "year": "2026",
+      "title": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network.",
+      "authors": [
+        "Penfold, R. S.",
+        "Merriman, N. A.",
+        "Khor, H. M.",
+        "Hertz, K.",
+        "Dinamarca-Montecinos, J. L.",
+        "McGlasson, R.",
+        "Close, J. C. T.",
+        "Ojeda-Thies, C.",
+        "MacLullich, A. M. J.",
+        "Johansen, A."
+      ],
+      "journal": "Age and ageing",
+      "volume": "55",
+      "issue": "12",
+      "pages": "",
+      "doi": "10.1093/ageing/afag354",
       "topic": "ortho",
       "auto": true
     },
