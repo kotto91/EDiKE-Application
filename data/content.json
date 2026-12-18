@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-12-17T11:28:23.467Z",
+  "updatedAt": "2026-12-18T10:57:47.980Z",
   "excludedPmids": [
     "42811181",
     "43008640",
     "43045182"
   ],
   "news": [
+    {
+      "id": "2703",
+      "date": "2026-12-17",
+      "title": "Κυκλοφόρησε ο οδηγός λειτουργικής ανεξαρτησίας και ευεξίας μετά από οστεοπορωτικό κάταγμα",
+      "excerpt": "Ο νέος οδηγός 44 σελίδων είναι διαθέσιμος για λήψη σε PDF.",
+      "link": "https://ffngr.eu/%ce%ba%cf%85%ce%ba%ce%bb%ce%bf%cf%86%cf%8c%cf%81%ce%b7%cf%83%ce%b5-%ce%bf-%ce%bf%ce%b4%ce%b7%ce%b3%cf%8c%cf%82-%ce%bb%ce%b5%ce%b9%cf%84%ce%bf%cf%85%cf%81%ce%b3%ce%b9%ce%ba%ce%ae%cf%82-%ce%b1%ce%bd/"
+    },
     {
       "id": "2512",
       "date": "2026-12-12",
@@ -1057,6 +1064,31 @@
       "pages": "",
       "doi": "10.1093/ageing/afag354",
       "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43112120",
+      "date": "2026-11-30",
+      "year": "2026",
+      "title": "Bisphosphonate use and mortality among Korean women with osteoporosis: A nationwide cohort study.",
+      "authors": [
+        "Park, J. M.",
+        "Kim, M.",
+        "Lee, J. W.",
+        "Kim, K. Y.",
+        "Shin, J.",
+        "Han, K.",
+        "Kim, Y. S.",
+        "Park, Y. C.",
+        "Kim, Y.",
+        "Kim, B. T."
+      ],
+      "journal": "Medicine",
+      "volume": "105",
+      "issue": "48",
+      "pages": "e51731",
+      "doi": "10.1097/MD.0000000000051731",
+      "topic": "risk",
       "auto": true
     },
     {
