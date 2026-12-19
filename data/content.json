@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:57:47.980Z",
+  "updatedAt": "2026-12-19T10:29:01.762Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -205,6 +205,70 @@
       "issue": "1",
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43211299",
+      "date": "2026-12-19",
+      "year": "2026",
+      "title": "Changes in Post-Acute Care Use Across the Pandemic and Beyond: A Rehabilitation Service Area Analysis.",
+      "authors": [
+        "Nam, S.",
+        "Tahashilder, M. I.",
+        "Kuo, Y. F.",
+        "Schmidt, S.",
+        "Li, C. Y.",
+        "Reistetter, T. A."
+      ],
+      "journal": "Journal of the American Medical Directors Association",
+      "volume": "28",
+      "issue": "2",
+      "pages": "106561",
+      "doi": "10.1016/j.jamda.2026.106561",
+      "topic": "rehab",
+      "auto": true
+    },
+    {
+      "id": "43210981",
+      "date": "2026-12-19",
+      "year": "2026",
+      "title": "Rationalizing the use of additional care resources for aged care in acute settings: a person-centred quality improvement study.",
+      "authors": [
+        "Garratt, K.",
+        "Sammut, M.",
+        "Rog, K.",
+        "McWilliam, K.",
+        "Vivekanantham, K.",
+        "Omarit, R.",
+        "Woltsche, B.",
+        "Wynne, R."
+      ],
+      "journal": "Contemporary nurse",
+      "volume": "",
+      "issue": "",
+      "pages": "1-12",
+      "doi": "10.1080/10376178.2026.2779062",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43212154",
+      "date": "2026-12-19",
+      "year": "2026",
+      "title": "Beyond the nodule: The chest CT as a cardiopulmonary health examination an evidence-informed framework for opportunistic detection, standardized reporting, and clinical action.",
+      "authors": [
+        "Ghasemiesfe, A.",
+        "Piran, M.",
+        "Nardo, L.",
+        "Ng, Q.",
+        "Naganawa, S."
+      ],
+      "journal": "Current problems in diagnostic radiology",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1067/j.cpradiol.2026.12.009",
       "topic": "ortho",
       "auto": true
     },
