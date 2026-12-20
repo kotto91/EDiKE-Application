@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-12-19T10:29:01.762Z",
+  "updatedAt": "2026-12-20T09:47:04.848Z",
   "excludedPmids": [
     "42811181",
     "43008640",
     "43045182"
   ],
   "news": [
+    {
+      "id": "2722",
+      "date": "2026-12-20",
+      "title": "Έναρξη υποβολής εργασιών για το 6ο Πανελλήνιο Διαδικτυακό Συνέδριο του Ε.Δι.Κ.Ε.",
+      "excerpt": "Ξεκίνησε η υποβολή περιλήψεων για το 6ο Συνέδριο (16–18 Απριλίου 2027). Προθεσμία: 28 Φεβρουαρίου 2027.",
+      "link": "https://ffngr.eu/%ce%ad%ce%bd%ce%b1%cf%81%ce%be%ce%b7-%cf%85%cf%80%ce%bf%ce%b2%ce%bf%ce%bb%ce%ae%cf%82-%ce%b5%cf%81%ce%b3%ce%b1%cf%83%ce%b9%cf%8e%ce%bd-%ce%b3%ce%b9%ce%b1-%cf%84%ce%bf-6%ce%bf-%cf%80%ce%b1%ce%bd%ce%b5/"
+    },
     {
       "id": "2703",
       "date": "2026-12-17",
@@ -206,6 +213,89 @@
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
       "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43214659",
+      "date": "2026-12-20",
+      "year": "2027",
+      "title": "Serum bicarbonate and the recording of osteoporosis diagnosis and fracture in electronic health records: A cohort study.",
+      "authors": [
+        "Montano, C.",
+        "Moen, J."
+      ],
+      "journal": "Bone reports",
+      "volume": "32",
+      "issue": "",
+      "pages": "101978",
+      "doi": "10.1016/j.bonr.2026.101978",
+      "topic": "risk",
+      "auto": true
+    },
+    {
+      "id": "43216239",
+      "date": "2026-12-20",
+      "year": "2026",
+      "title": "Short-term inpatient intervention using a commonly available vitamin D-fortified milk beverage improves vitamin D status in older adults with hip fractures.",
+      "authors": [
+        "Saito, A.",
+        "Inoue, T.",
+        "Amakasu, K.",
+        "Kamada, N.",
+        "Brown, A.",
+        "Kasai, A.",
+        "Furusawa, M.",
+        "Kobayashi, S."
+      ],
+      "journal": "Nutrition and health",
+      "volume": "",
+      "issue": "",
+      "pages": "2601060261515539",
+      "doi": "10.1177/02601060261515539",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43214797",
+      "date": "2026-12-20",
+      "year": "2026",
+      "title": "Discordance Between Prescribed and Self-Reported Weight-Bearing After Extracapsular Hip Fracture Fixation in Older Adults: A Prospective Observational Cohort Study.",
+      "authors": [
+        "Sassine, A.",
+        "Hassoun, A.",
+        "El Tannoury, B.",
+        "Bou Akar, E.",
+        "Nakhle, N.",
+        "Hajj Moussa, M.",
+        "Tawk, C.",
+        "Lahoud, J. C.",
+        "Hoyek, F."
+      ],
+      "journal": "Orthopedic reviews",
+      "volume": "18",
+      "issue": "",
+      "pages": "177213",
+      "doi": "10.52965/001c.177213",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43214707",
+      "date": "2026-12-20",
+      "year": "2026",
+      "title": "Clinical-Laboratory Prognostic Index for Predicting Long‑Term Prognosis in Osteoporotic Fracture Patients: A PCA‑Based Cohort Study.",
+      "authors": [
+        "Cai, H.",
+        "Pan, Y.",
+        "Zhou, Y.",
+        "Xiang, G."
+      ],
+      "journal": "Clinical interventions in aging",
+      "volume": "21",
+      "issue": "",
+      "pages": "661335",
+      "doi": "10.2147/CIA.S661335",
+      "topic": "risk",
       "auto": true
     },
     {
@@ -1102,6 +1192,25 @@
       "issue": "12",
       "pages": "3366-3374",
       "doi": "10.12669/pjms.42.12.16378",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43215707",
+      "date": "2026-12-01",
+      "year": "2026",
+      "title": "Abstract Supplement: Public Health.",
+      "authors": [
+        "Liao, Y. C.",
+        "Tsai, C. T.",
+        "Chien, W. C.",
+        "Wang, K. Y."
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "volume": "22 Suppl 6",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1002/alz71970_003968",
       "topic": "ortho",
       "auto": true
     },
