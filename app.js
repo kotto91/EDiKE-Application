@@ -36,6 +36,7 @@ const fmtDate = (iso, opts) => new Intl.DateTimeFormat("el-GR", opts || { day: "
 const state = {
   data: null,
   tab: store.get("tab", "news"),
+  tool: null,
   query: "",
   topic: "",
   favs: store.get("favs", []),
@@ -165,7 +166,7 @@ function post(o) {
         o.sub && h("div", { class: "psub" }, o.sub),
         h("div", { class: "when" }, o.isNew && h("span", { class: "badge" }, "ΝΕΟ"), o.when, " · 🌐"))),
     o.title && h("h3", { class: "pt" }, clean(o.title)),
-    o.body && clampText(o.body),
+    o.body && (o.full ? h("p", { class: "body" }, clean(o.body)) : clampText(o.body)),
     o.tags && h("div", { class: "tags" }, ...o.tags.map(t => h("span", { class: "tag" }, t))),
     o.extra,
     o.preview,
@@ -285,19 +286,81 @@ function fourAtView() {
   box.append(h("div", { class: "row" }, h("button", { class: "btn", onclick: () => { for (const k of Object.keys(fat)) delete fat[k]; render(); } }, "Καθαρισμός")));
   return box;
 }
-function toolCard(t) {
+const TOOLS = [
+  { id: "t-4at", name: "4AT", sub: "Παραλήρημα", icon: "🧠", color: "#3F7078",
+    title: "4AT – Διαλογή για παραλήρημα",
+    desc: "Γρήγορη διαλογή για παραλήρημα και γνωστική έκπτωση, με διαδραστικό υπολογισμό σκορ.",
+    points: ["Τέσσερα στοιχεία: επαγρύπνηση, AMT4, προσοχή (μήνες ανάποδα) και οξεία αλλαγή ή διακυμαινόμενη πορεία.",
+      "Σκορ 4 και άνω: πιθανό παραλήρημα. Σκορ 1–3: πιθανή γνωστική έκπτωση. Σκορ 0: λιγότερο πιθανά.",
+      "Δεν αποθηκεύεται καμία απάντηση."],
+    interactive: "4at", link: "https://www.the4at.com/", linkLabel: "Επίσημη πηγή (the4at.com)" },
+  { id: "t-frax", name: "FRAX", sub: "Κίνδυνος κατάγματος", icon: "🦴", color: "#EB712C",
+    title: "FRAX – Εκτίμηση κινδύνου κατάγματος",
+    desc: "Υπολογίζει την πιθανότητα μείζονος οστεοπορωτικού κατάγματος και κατάγματος ισχίου στα επόμενα 10 έτη, από κλινικούς παράγοντες κινδύνου και, προαιρετικά, την οστική πυκνότητα.",
+    points: ["Υπάρχει μοντέλο βασισμένο στην επιδημιολογία της Ελλάδας: επιλέξτε τη χώρα Ελλάδα στον υπολογιστή.",
+      "Το αποτέλεσμα συμπληρώνει την κλινική κρίση και δεν υποκαθιστά την ιατρική αξιολόγηση."],
+    link: "https://frax.shef.ac.uk/FRAX/", linkLabel: "Υπολογιστής FRAX (Πανεπιστήμιο Sheffield)" },
+  { id: "t-cfs", name: "Clinical Frailty Scale", sub: "Ευθραυστότητα", icon: "🚶", color: "#0F5DAD",
+    title: "Clinical Frailty Scale (CFS)",
+    desc: "Κλίμακα εννέα βαθμίδων για τη συνολική εκτίμηση της ευθραυστότητας ηλικιωμένου, από 1 (πολύ λειτουργικός) έως 9 (τελικό στάδιο).",
+    points: ["Βασίζεται στην κλινική κρίση και δεν είναι ερωτηματολόγιο.",
+      "Δεν σχεδιάστηκε για αναπηρία που οφείλεται σε πρόβλημα ενός μόνο συστήματος.",
+      "Η κλίμακα έχει πνευματικά δικαιώματα (Dalhousie University). Οι περιγραφές των βαθμίδων δεν αναπαράγονται εδώ· δείτε την επίσημη σελίδα, όπου εξηγούνται και οι όροι χρήσης."],
+    link: "https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html", linkLabel: "Επίσημη σελίδα (Dalhousie University)" },
+  { id: "t-toolkit", name: "FFN Clinical Toolkit", sub: "Οδηγός φροντίδας", icon: "🧰", color: "#6BB0A8",
+    title: "FFN Clinical Toolkit",
+    desc: "Οδηγός του Fragility Fracture Network (2020) που υποστηρίζει την εφαρμογή των κλινικών πυλώνων της Global Call to Action για τα κατάγματα ευθραυστότητας.",
+    points: ["Ο πρώτος κλινικός πυλώνας αφορά την πολυεπιστημονική συν-διαχείριση της οξείας φάσης του κατάγματος.",
+      "Διατίθεται δωρεάν στα αγγλικά, ενώ υπάρχουν και μεταφράσεις σε άλλες γλώσσες."],
+    link: "https://fragilityfracturenetwork.org/resources_list/clinical-toolkit/", linkLabel: "Σελίδα του Clinical Toolkit",
+    link2: "https://www.fragilityfracturenetwork.org/wp-content/uploads/2020/10/FFNClinicalToolkit_English_v1_web.pdf", link2Label: "Πλήρες κείμενο (PDF, αγγλικά)" },
+  { id: "t-mna", name: "Διατροφική διαλογή", sub: "MNA-SF", icon: "🥗", color: "#F0AE4F",
+    title: "Διατροφική διαλογή – Mini Nutritional Assessment Short Form (MNA-SF)",
+    desc: "Σύντομο εργαλείο διαλογής με έξι ερωτήσεις, για τον κίνδυνο υποσιτισμού σε ηλικιωμένους άνω των 65 ετών.",
+    points: ["Βαθμολογία: 12–14 φυσιολογική θρεπτική κατάσταση, 8–11 κίνδυνος υποσιτισμού, 0–7 υποσιτισμός.",
+      "Σε περίπτωση κινδύνου συνεχίζεται η πληρέστερη αξιολόγηση, για παράδειγμα με το πλήρες MNA των 18 στοιχείων.",
+      "Το έντυπο έχει πνευματικά δικαιώματα (Nestlé) και οι ερωτήσεις δεν αναπαράγονται εδώ· χρησιμοποιήστε το επίσημο έντυπο."],
+    link: "https://www.mna-elderly.com/", linkLabel: "Επίσημη σελίδα MNA (mna-elderly.com)" }
+];
+const toolById = id => TOOLS.find(t => t.id === id);
+const toolAvatar = t => h("div", { class: "av txt", style: "background:" + t.color, "aria-hidden": "true" }, t.icon);
+const hostOf = u => { try { return new URL(u).hostname; } catch (e) { return ""; } };
+
+function toolTile(t) {
+  return h("button", { class: "tile", onclick: () => { location.hash = "#tools/" + t.id; } },
+    h("span", { class: "ti", style: "background:" + t.color, "aria-hidden": "true" }, t.icon),
+    h("span", { class: "tn" }, t.name),
+    h("span", { class: "ts" }, t.sub));
+}
+function toolPage(t) {
+  const links = [preview(safeUrl(t.link), t.linkLabel, hostOf(t.link))];
+  if (t.link2) links.push(preview(safeUrl(t.link2), t.link2Label, hostOf(t.link2)));
   return post({
-    avatar: h("div", { class: "av txt", style: "background:#6BB0A8", "aria-hidden": "true" }, "🧰"),
-    name: "Ε.Δι.Κ.Ε.", sub: "Εργαλείο / κλίμακα αξιολόγησης", when: "Για επαγγελματίες υγείας",
-    title: t.name, body: t.desc,
-    extra: t.interactive === "4at" ? h("div", { class: "tool-in" }, fourAtView()) : null,
-    preview: preview(safeUrl(t.link), "Επίσημη πηγή", new URL(safeUrl(t.link), location.href).hostname),
-    actions: [favAct("t", t.id), act("↗", "Άνοιγμα", { href: safeUrl(t.link) })]
+    avatar: toolAvatar(t), name: t.name, sub: t.sub, when: "Εργαλείο για επαγγελματίες υγείας",
+    title: t.title, body: t.desc, full: true,
+    extra: h("div", { class: "tool-in" },
+      h("ul", { class: "pts" }, ...t.points.map(p => h("li", null, p))),
+      t.interactive === "4at" && fourAtView()),
+    preview: h("div", null, ...links),
+    actions: [favAct("t", t.id), act("↗", "Άνοιγμα", { href: safeUrl(t.link) }), shareAct(t.title, safeUrl(t.link))]
+  });
+}
+function toolSummary(t) {
+  return post({
+    avatar: toolAvatar(t), name: t.name, sub: t.sub, when: "Εργαλείο",
+    title: t.title, body: t.desc,
+    actions: [favAct("t", t.id), act("📂", "Άνοιγμα εργαλείου", { fn: () => { state.tab = "tools"; location.hash = "#tools/" + t.id; } })]
   });
 }
 function viewTools() {
-  return [h("h2", null, "Ψηφιακά εργαλεία & κλίμακες αξιολόγησης"), ...(state.data.tools || []).map(toolCard),
+  const t = state.tool && toolById(state.tool);
+  if (t) return [
+    h("button", { class: "back", onclick: () => { location.hash = "#tools"; } }, "← Όλα τα εργαλεία"),
+    toolPage(t),
     h("p", { class: "note" }, "Οι σύνδεσμοι οδηγούν στις επίσημες πηγές. Ελέγξτε τους όρους χρήσης κάθε εργαλείου πριν από κλινική εφαρμογή.")];
+  return [h("h2", null, "Ψηφιακά εργαλεία & κλίμακες αξιολόγησης"),
+    h("div", { class: "tgrid" }, ...TOOLS.map(toolTile)),
+    h("p", { class: "note" }, "Πατήστε ένα τετράγωνο για να ανοίξει η σελίδα του εργαλείου.")];
 }
 
 function viewSaved() {
@@ -308,7 +371,7 @@ function viewSaved() {
     if (t === "n") { const x = d.news.find(i => i.id === id); if (x) items.push(newsCard(x)); }
     if (t === "a") { const x = d.articles.find(i => i.id === id); if (x) items.push(articleCard(x)); }
     if (t === "e") { const x = d.events.find(i => i.id === id); if (x) items.push(eventCard(x)); }
-    if (t === "t") { const x = (d.tools || []).find(i => i.id === id); if (x) items.push(toolCard(x)); }
+    if (t === "t") { const x = toolById(id); if (x) items.push(toolSummary(x)); }
   }
   return [h("h2", null, "Αποθηκευμένα"),
     items.length ? items : h("p", { class: "empty" }, "Πατήστε «☆ Αποθήκευση» σε νέα, άρθρα ή εκδηλώσεις για να τα βρείτε εδώ.")];
@@ -332,7 +395,7 @@ function render() {
 
 function setTab(t) {
   const prev = state.tab;
-  state.tab = t; store.set("tab", t);
+  state.tab = t; state.tool = null; store.set("tab", t);
   render();
   markSeen(t);
   window.scrollTo(0, 0);
@@ -387,8 +450,19 @@ document.getElementById("searchPill").addEventListener("click", () => {
   const i = document.querySelector("input[type=search]"); if (i) i.focus();
 });
 document.getElementById("bell").addEventListener("click", toggleNotifications);
-window.addEventListener("hashchange", () => { const t = location.hash.slice(1); if (["news", "articles", "events", "tools", "saved"].includes(t) && t !== state.tab) setTab(t); });
-{ const t = location.hash.slice(1); if (["news", "articles", "events", "tools", "saved"].includes(t)) state.tab = t; }
+const TABS = ["news", "articles", "events", "tools", "saved"];
+function readHash() {
+  const [t, sub] = location.hash.slice(1).split("/");
+  return TABS.includes(t) ? { t, tool: t === "tools" && toolById(sub) ? sub : null } : null;
+}
+window.addEventListener("hashchange", () => {
+  const r = readHash(); if (!r) return;
+  const changed = r.t !== state.tab;
+  state.tab = r.t; state.tool = r.tool; store.set("tab", r.t);
+  render(); if (changed) markSeen(r.t);
+  window.scrollTo(0, 0);
+});
+{ const r = readHash(); if (r) { state.tab = r.t; state.tool = r.tool; } }
 
 if ("serviceWorker" in navigator) { try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch (e) { /* ignore */ } }
 
