@@ -108,8 +108,8 @@ function apa(a) {
   const title = /[.?!]$/.test(a.title) ? a.title : a.title + ".";
   return `${names} (${a.year}). ${title} ${a.journal}${vol ? ", " + vol : ""}${a.pages ? ", " + a.pages : ""}. https://doi.org/${a.doi}`;
 }
-async function copyText(t) {
-  try { await navigator.clipboard.writeText(t); toast("Η αναφορά APA αντιγράφηκε."); }
+async function copyText(t, msg) {
+  try { await navigator.clipboard.writeText(t); toast(msg || "Η αναφορά APA αντιγράφηκε."); }
   catch (e) { toast("Η αντιγραφή δεν ήταν δυνατή."); }
 }
 
@@ -126,44 +126,93 @@ function downloadIcs(ev) {
   document.body.append(a); a.click(); a.remove();
 }
 
-/* ---------- προβολές ---------- */
+/* ---------- προβολές (εμφάνιση τύπου feed) ---------- */
+const decoder = document.createElement("textarea");
+const clean = x => { if (!x) return x; decoder.innerHTML = String(x).replace(/</g, "&lt;"); return decoder.value; };
+
+function act(icon, label, o = {}) {
+  const attrs = { class: "act" + (o.on ? " on" : "") + (o.cls ? " " + o.cls : "") };
+  if (o.href) { attrs.href = o.href; attrs.target = "_blank"; attrs.rel = "noopener"; }
+  if (o.fn) attrs.onclick = o.fn;
+  if (o.pressed != null) attrs["aria-pressed"] = String(o.pressed);
+  return h(o.href ? "a" : "button", attrs, h("span", { class: "ai", "aria-hidden": "true" }, icon), h("span", null, label));
+}
+const favAct = (type, id) => {
+  const k = favKey(type, id), on = isFav(k);
+  return act(on ? "★" : "☆", on ? "Αποθηκεύτηκε" : "Αποθήκευση", { on, pressed: on, fn: () => toggleFav(k) });
+};
+function shareAct(title, url, short) {
+  return act("↗", short ? "" : "Κοινοποίηση", { cls: short ? "icononly" : "", fn: () => {
+    if (navigator.share) navigator.share({ title, url }).catch(() => {});
+    else copyText(url, "Ο σύνδεσμος αντιγράφηκε.");
+  } });
+}
+function clampText(t) {
+  const p = h("p", { class: "body" }, clean(t));
+  if (String(t).length <= 170) return p;
+  p.classList.add("clamp");
+  const b = h("button", { class: "more", onclick: () => { p.classList.remove("clamp"); b.remove(); } }, "…περισσότερα");
+  return h("div", null, p, b);
+}
+const preview = (href, title, sub) => h("a", { class: "preview", href, target: "_blank", rel: "noopener" },
+  h("div", { class: "rib", "aria-hidden": "true" }, h("i"), h("i"), h("i"), h("i"), h("i")),
+  h("div", { class: "pi" }, h("div", { class: "pt2" }, title), h("div", { class: "pd" }, sub)));
+function post(o) {
+  return h("article", { class: "card post" },
+    h("header", { class: "ph" }, o.avatar,
+      h("div", { class: "who" },
+        h("div", { class: "name" }, o.name),
+        o.sub && h("div", { class: "psub" }, o.sub),
+        h("div", { class: "when" }, o.isNew && h("span", { class: "badge" }, "ΝΕΟ"), o.when, " · 🌐"))),
+    o.title && h("h3", { class: "pt" }, clean(o.title)),
+    o.body && clampText(o.body),
+    o.tags && h("div", { class: "tags" }, ...o.tags.map(t => h("span", { class: "tag" }, t))),
+    o.extra,
+    o.preview,
+    h("footer", { class: "bar" }, ...o.actions));
+}
+const NET = "Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας";
+const orgAvatar = () => h("img", { class: "av", src: "icon-192.png", width: 48, height: 48, alt: "" });
+const COLORS = ["#3F7078", "#EB712C", "#0F5DAD", "#6BB0A8", "#b5651d"];
+const hue = s => COLORS[[...String(s)].reduce((a, c) => a + c.charCodeAt(0), 0) % COLORS.length];
+
 function newsCard(n) {
   const isNew = state.fresh.news.includes(n.id) && state.tab === "news";
-  return h("article", { class: "card" },
-    h("div", { class: "meta" }, isNew && h("span", { class: "badge" }, "ΝΕΟ"), fmtDate(n.date)),
-    h("h3", null, n.title),
-    n.excerpt && h("p", { class: "gist" }, n.excerpt),
-    h("div", { class: "row" },
-      h("a", { class: "btn primary", href: safeUrl(n.link), target: "_blank", rel: "noopener" }, "Ανάγνωση στο ffngr.eu ↗"),
-      favBtn("n", n.id)));
+  return post({
+    avatar: orgAvatar(), name: "Ε.Δι.Κ.Ε.", sub: NET, isNew, when: fmtDate(n.date),
+    title: n.title, body: n.excerpt,
+    preview: preview(safeUrl(n.link), "Ανάγνωση ολόκληρης της είδησης", "ffngr.eu"),
+    actions: [favAct("n", n.id), act("📖", "Ανάγνωση", { href: safeUrl(n.link) }), shareAct(clean(n.title), safeUrl(n.link))]
+  });
 }
 
 function articleCard(a) {
   const isNew = state.fresh.articles.includes(a.id) && state.tab === "articles";
   const who = a.authors.length > 3 ? a.authors.slice(0, 3).join(", ") + " et al." : a.authors.join(", ");
-  return h("article", { class: "card" },
-    h("div", { class: "meta" },
-      isNew && h("span", { class: "badge" }, "ΝΕΟ"),
-      a.topic && TOPICS[a.topic] && h("span", { class: "tag" }, TOPICS[a.topic]),
-      fmtDate(a.date, { month: "short", year: "numeric" })),
-    h("h3", null, a.title),
-    h("div", { class: "meta" }, who + " · " + a.journal),
-    (a.gist || a.abstract) && h("p", { class: "gist" }, a.gist || a.abstract),
-    h("div", { class: "row" },
-      h("a", { class: "btn primary", href: "https://doi.org/" + encodeURI(a.doi), target: "_blank", rel: "noopener" }, "DOI ↗"),
-      h("a", { class: "btn", href: "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(a.id) + "/", target: "_blank", rel: "noopener" }, "PubMed ↗"),
-      h("button", { class: "btn", onclick: () => copyText(apa(a)) }, "Αναφορά APA"),
-      favBtn("a", a.id)));
+  const doi = "https://doi.org/" + encodeURI(a.doi);
+  return post({
+    avatar: h("div", { class: "av txt", style: "background:" + hue(a.journal), "aria-hidden": "true" }, (a.journal || "?").replace(/^The\s+/i, "").charAt(0).toUpperCase()),
+    name: a.journal, sub: who, isNew, when: fmtDate(a.date, { month: "short", year: "numeric" }),
+    title: a.title, body: a.gist || a.abstract,
+    tags: a.topic && TOPICS[a.topic] ? [TOPICS[a.topic]] : null,
+    preview: preview(doi, "Δείτε το άρθρο (DOI)", "doi.org/" + a.doi),
+    actions: [favAct("a", a.id),
+      act("🔗", "PubMed", { href: "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(a.id) + "/" }),
+      act("❝", "APA", { fn: () => copyText(apa(a)) }),
+      shareAct(a.title, doi, true)]
+  });
 }
 
 function eventCard(e) {
-  return h("article", { class: "card" },
-    h("div", { class: "meta" }, h("span", { class: "tag" }, e.group), fmtDate(e.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" })),
-    h("h3", null, e.title),
-    h("div", { class: "row" },
-      h("a", { class: "btn primary", href: safeUrl(e.link), target: "_blank", rel: "noopener" }, "Λεπτομέρειες ↗"),
-      h("button", { class: "btn", onclick: () => downloadIcs(e) }, "＋ Ημερολόγιο"),
-      favBtn("e", e.id)));
+  const d = new Date(e.date + "T12:00:00");
+  const link = safeUrl(e.link);
+  return post({
+    avatar: h("div", { class: "av date", "aria-hidden": "true" }, h("small", null, new Intl.DateTimeFormat("el-GR", { month: "short" }).format(d).replace(".", "")), h("b", null, String(d.getDate()))),
+    name: e.group, sub: fmtDate(e.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" }), when: "Εκδήλωση",
+    title: e.title,
+    preview: preview(link, "Λεπτομέρειες εκδήλωσης", "ffngr.eu"),
+    actions: [favAct("e", e.id), act("＋", "Ημερολόγιο", { fn: () => downloadIcs(e) }), shareAct(e.title, link)]
+  });
 }
 
 const attribution = () => h("p", { class: "note" },
@@ -237,12 +286,14 @@ function fourAtView() {
   return box;
 }
 function toolCard(t) {
-  return h("article", { class: "card" },
-    h("h3", null, t.name), h("p", { class: "gist" }, t.desc),
-    t.interactive === "4at" && fourAtView(),
-    h("div", { class: "row" },
-      h("a", { class: "btn primary", href: safeUrl(t.link), target: "_blank", rel: "noopener" }, "Επίσημη πηγή ↗"),
-      favBtn("t", t.id)));
+  return post({
+    avatar: h("div", { class: "av txt", style: "background:#6BB0A8", "aria-hidden": "true" }, "🧰"),
+    name: "Ε.Δι.Κ.Ε.", sub: "Εργαλείο / κλίμακα αξιολόγησης", when: "Για επαγγελματίες υγείας",
+    title: t.name, body: t.desc,
+    extra: t.interactive === "4at" ? h("div", { class: "tool-in" }, fourAtView()) : null,
+    preview: preview(safeUrl(t.link), "Επίσημη πηγή", new URL(safeUrl(t.link), location.href).hostname),
+    actions: [favAct("t", t.id), act("↗", "Άνοιγμα", { href: safeUrl(t.link) })]
+  });
 }
 function viewTools() {
   return [h("h2", null, "Ψηφιακά εργαλεία & κλίμακες αξιολόγησης"), ...(state.data.tools || []).map(toolCard),
@@ -275,8 +326,6 @@ function render() {
     const dot = b.querySelector(".dot");
     if (dot) dot.hidden = on || !(state.fresh[b.dataset.tab] || []).length;
   });
-  const anyFresh = ["news", "articles", "events"].some(k => state.tab !== k && (state.fresh[k] || []).length);
-  document.querySelector("#menuBtn .dot").hidden = !anyFresh;
   updateBell();
   if (keepSearch) { const s = document.querySelector("input[type=search]"); if (s) s.focus(); }
 }
@@ -284,7 +333,6 @@ function render() {
 function setTab(t) {
   const prev = state.tab;
   state.tab = t; store.set("tab", t);
-  closeMenu();
   render();
   markSeen(t);
   window.scrollTo(0, 0);
@@ -334,26 +382,14 @@ function toast(msg) {
 }
 
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab)));
-/* αναδιπλούμενο μενού πάνω αριστερά */
-function closeMenu() { document.getElementById("menu").hidden = true; document.getElementById("menuBtn").setAttribute("aria-expanded", "false"); }
-function toggleMenu() {
-  const m = document.getElementById("menu");
-  m.hidden = !m.hidden;
-  document.getElementById("menuBtn").setAttribute("aria-expanded", String(!m.hidden));
-}
-document.getElementById("menuBtn").addEventListener("click", e => { e.stopPropagation(); toggleMenu(); });
-document.addEventListener("click", e => { if (!e.target.closest("#menu")) closeMenu(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+document.getElementById("searchPill").addEventListener("click", () => {
+  setTab("articles");
+  const i = document.querySelector("input[type=search]"); if (i) i.focus();
+});
 document.getElementById("bell").addEventListener("click", toggleNotifications);
 window.addEventListener("hashchange", () => { const t = location.hash.slice(1); if (["news", "articles", "events", "tools", "saved"].includes(t) && t !== state.tab) setTab(t); });
 { const t = location.hash.slice(1); if (["news", "articles", "events", "tools", "saved"].includes(t)) state.tab = t; }
 
 if ("serviceWorker" in navigator) { try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch (e) { /* ignore */ } }
-
-{ // λογότυπο: εμφανίζεται μόλις υπάρχει το αρχείο logo.jpg, αλλιώς μένει το κείμενο
-  const logo = document.getElementById("logo");
-  const show = () => { logo.hidden = false; document.getElementById("wm").hidden = true; };
-  if (logo.complete && logo.naturalWidth) show(); else logo.addEventListener("load", show);
-}
 
 load().then(() => markSeen(state.tab));

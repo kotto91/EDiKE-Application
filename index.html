@@ -4,36 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ε.Δι.Κ.Ε. – Ενημέρωση επαγγελματιών υγείας</title>
-<meta name="theme-color" content="#3F7078">
+<meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="top">
-  <div class="left">
-  <button id="menuBtn" class="icon-btn" aria-label="Μενού" aria-haspopup="true" aria-expanded="false" aria-controls="menu">☰<span class="dot" hidden></span></button>
-  <div class="brand">
-    <img id="logo" src="https://ffngr.eu/wp-content/uploads/2026/11/FFN-logoGR-2-1-400x241.jpg" width="400" height="241" decoding="async" alt="Ε.Δι.Κ.Ε. – Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας" hidden>
-    <div id="wm">
-      <div class="wordmark">Ε.Δι.Κ.Ε.</div>
-      <div class="sub">Ελληνικό Δίκτυο Καταγμάτων Ευθραυστότητας</div>
-    </div>
+  <div class="top-in">
+    <img class="top-logo" src="icon-192.png" width="36" height="36" alt="Ε.Δι.Κ.Ε.">
+    <button id="searchPill" class="pill" type="button" aria-label="Αναζήτηση άρθρων">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 19.6 16.4 15a7.5 7.5 0 1 0-1.4 1.4l4.6 4.6zM4 10.5a6.5 6.5 0 1 1 13 0 6.5 6.5 0 0 1-13 0z" fill="currentColor"/></svg>
+      <span>Αναζήτηση</span>
+    </button>
+    <button id="bell" class="icon-btn" aria-label="Ειδοποιήσεις" title="Ειδοποιήσεις">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6.5V11a7 7 0 0 0-5.5-6.8V3.5a1.5 1.5 0 0 0-3 0v.7A7 7 0 0 0 5 11v4.5L3 17.5V19h18v-1.5l-2-2z" fill="currentColor"/></svg>
+    </button>
   </div>
-  </div>
-  <button id="bell" class="icon-btn" aria-label="Ειδοποιήσεις" title="Ειδοποιήσεις">🔔</button>
 </header>
-<div class="ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 
-<nav class="tabs" id="menu" aria-label="Ενότητες" hidden>
-  <button role="menuitem" data-tab="news">Νέα<span class="dot" hidden></span></button>
-  <button role="menuitem" data-tab="articles">Άρθρα<span class="dot" hidden></span></button>
-  <button role="menuitem" data-tab="events">Εκδηλώσεις<span class="dot" hidden></span></button>
-  <button role="menuitem" data-tab="tools">Εργαλεία</button>
-  <button role="menuitem" data-tab="saved">Αποθηκευμένα</button>
-</nav>
 <main id="view" tabindex="-1" aria-live="polite"></main>
+
+<nav class="tabs" id="menu" aria-label="Ενότητες">
+  <button data-tab="news" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 9v2h-2v7a3 3 0 0 1-3 3h-4v-6h-4v6H6a3 3 0 0 1-3-3v-7H1V9l11-7 5 3.18V2h3v5.09z" fill="currentColor"/></svg><span>Νέα</span><i class="dot" hidden></i></button>
+  <button data-tab="articles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3v18H3V3h18zM8 7H6v2h2V7zm10 0h-8v2h8V7zM8 11H6v2h2v-2zm10 0h-8v2h8v-2zM8 15H6v2h2v-2zm10 0h-8v2h8v-2z" fill="currentColor"/></svg><span>Άρθρα</span><i class="dot" hidden></i></button>
+  <button data-tab="events"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18V3zm16 4H5V5h14zM7 10h4v4H7z" fill="currentColor"/></svg><span>Εκδηλώσεις</span><i class="dot" hidden></i></button>
+  <button data-tab="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-4V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zM10 4h4v2h-4zm4 11h-4v-2h4z" fill="currentColor"/></svg><span>Εργαλεία</span></button>
+  <button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4-7 4V5a2 2 0 0 1 2-2z" fill="currentColor"/></svg><span>Αποθηκευμένα</span></button>
+</nav>
 
 <div id="toast" role="status" hidden></div>
 <script src="app.js"></script>
