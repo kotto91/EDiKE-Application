@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:36:54.710Z",
+  "updatedAt": "2026-12-21T12:39:37.470Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -213,6 +213,29 @@
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
       "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43216914",
+      "date": "2026-12-21",
+      "year": "2026",
+      "title": "Osteoporosis treatment after hip fracture: a retrospective chart review across three care models.",
+      "authors": [
+        "Salvesen, E. S.",
+        "Engemyr, T. E.",
+        "Lønne, G.",
+        "Taraldsen, K.",
+        "Asheim, A.",
+        "Opdal, K.",
+        "Saltvedt, I.",
+        "Johnsen, L. G."
+      ],
+      "journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1007/s00198-026-08383-x",
+      "topic": "risk",
       "auto": true
     },
     {
