@@ -1,11 +1,32 @@
 {
-  "updatedAt": "2026-12-22T12:26:54.924Z",
+  "updatedAt": "2026-12-23T12:00:10.613Z",
   "excludedPmids": [
     "42811181",
     "43008640",
     "43045182"
   ],
   "news": [
+    {
+      "id": "2839",
+      "date": "2026-12-23",
+      "title": "Το Ε.Δι.Κ.Ε. στο Newsbomb: η ζωή μετά από ένα κάταγμα",
+      "excerpt": "Ρεπορτάζ του Newsbomb για την ανάρρωση μετά από κάταγμα ευθραυστότητας, με τον Πρόεδρο του Ε.Δι.Κ.Ε. Ηλία Παναγιωτόπουλο και τον Σύλλογο «Πεταλούδα».",
+      "link": "https://ffngr.eu/edike-newsbomb-zoi-meta-to-katagma/"
+    },
+    {
+      "id": "2824",
+      "date": "2026-12-23",
+      "title": "14ο Παγκόσμιο Συνέδριο FFN 2027 στη Μαλαισία",
+      "excerpt": "Το 14ο Παγκόσμιο Συνέδριο του Δικτύου Καταγμάτων Ευθραυστότητας (Fragility Fracture  [&#8230;]",
+      "link": "https://ffngr.eu/14%ce%bf-%cf%80%ce%b1%ce%b3%ce%ba%cf%8c%cf%83%ce%bc%ce%b9%ce%bf-%cf%83%cf%85%ce%bd%ce%ad%ce%b4%cf%81%ce%b9%ce%bf-ffn-2027-%cf%83%cf%84%ce%b7-%ce%bc%ce%b1%ce%bb%ce%b1%ce%b9%cf%83%ce%af%ce%b1/"
+    },
+    {
+      "id": "2732",
+      "date": "2026-12-22",
+      "title": "Αποκατάσταση Καταγμάτων Ευθραυστότητας σε Ασθενείς με Άνοια και Γνωσιακές Διαταραχές",
+      "excerpt": "Σάββατο 16 Ιανουαρίου 2027, 10.00–11.30 π.μ. (διαδικτυακά) 2ο διαδικτυακό σεμινάριο  [&#8230;]",
+      "link": "https://ffngr.eu/2%ce%bf-%ce%b4%ce%b9%ce%b1%ce%b4%ce%b9%ce%ba%cf%84%cf%85%ce%b1%ce%ba%cf%8c-%cf%83%ce%b5%ce%bc%ce%b9%ce%bd%ce%ac%cf%81%ce%b9%ce%bf-%ce%b1%cf%80%ce%bf%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b1%cf%83/"
+    },
     {
       "id": "2722",
       "date": "2026-12-20",
@@ -112,6 +133,13 @@
       "link": "https://ffngr.eu/%ce%b1%cf%80%ce%bf%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b1%cf%83%ce%b7-%ce%bc%ce%b5%cf%84%ce%ac-%ce%b1%cf%80%cf%8c-%ce%ba%ce%ac%cf%84%ce%b1%ce%b3%ce%bc%ce%b1-%ce%b9%cf%83%cf%87%ce%af%ce%bf%cf%85/"
     },
     {
+      "id": "2775",
+      "date": "2026-05-22",
+      "title": "Αξιολόγηση κινδύνου πτώσεων στο ΚΑΠΗ Αρχαίας Κορίνθου",
+      "excerpt": "Αξιολόγηση μυϊκής δύναμης, ισορροπίας και κινδύνου πτώσεων σε άτομα άνω των 65 ετών.",
+      "link": "https://ffngr.eu/%ce%b1%ce%be%ce%b9%ce%bf%ce%bb%cf%8c%ce%b3%ce%b7%cf%83%ce%b7-%ce%ba%ce%b9%ce%bd%ce%b4%cf%8d%ce%bd%ce%bf%cf%85-%cf%80%cf%84%cf%8e%cf%83%ce%b5%cf%89%ce%bd-%cf%83%cf%84%ce%bf-%ce%ba%ce%b1%cf%80%ce%b7/"
+    },
+    {
       "id": "2366",
       "date": "2026-03-14",
       "title": "Χαιρετισμός στο 33ο Συνέδριο του Παννελήνιου Συλλόγου Φυσικοθεραπευτών 2026",
@@ -212,6 +240,66 @@
       "issue": "1",
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43228101",
+      "date": "2026-12-23",
+      "year": "2026",
+      "title": "Muscle Strength, Nutritional Risk, and Oral Intake: Multidomain Assessment and Discharge Function After Hip Fracture.",
+      "authors": [
+        "Yoshimura, Y.",
+        "Hikuma, M.",
+        "Matsumoto, A.",
+        "Akasaki, S.",
+        "Yoneda, K.",
+        "Kuzuhara, A.",
+        "Iwasaka, M.",
+        "Nagano, F."
+      ],
+      "journal": "Clinical nutrition ESPEN",
+      "volume": "",
+      "issue": "",
+      "pages": "105307",
+      "doi": "10.1016/j.clnesp.2026.105307",
+      "topic": "risk",
+      "auto": true
+    },
+    {
+      "id": "43227856",
+      "date": "2026-12-23",
+      "year": "2026",
+      "title": "Key exercise characteristics associated with functional recovery after hip fracture in older adults: an umbrella review.",
+      "authors": [
+        "Zambrano-Martín, J.",
+        "Gómez-Conesa, A.",
+        "Méndez-Sánchez, R.",
+        "Mendoza-Puente, M."
+      ],
+      "journal": "Geriatric nursing (New York, N.Y.)",
+      "volume": "76",
+      "issue": "",
+      "pages": "104521",
+      "doi": "10.1016/j.gerinurse.2026.104521",
+      "topic": "rehab",
+      "auto": true
+    },
+    {
+      "id": "43227870",
+      "date": "2026-12-23",
+      "year": "2026",
+      "title": "Orthogeriatric co-management versus usual orthopaedic care for long-term functional recovery and independence in older adults with hip fracture: A systematic review and meta-analysis.",
+      "authors": [
+        "Passarelli, J. L.",
+        "Musallam, A. M.",
+        "Shdid, R. A."
+      ],
+      "journal": "Archives of gerontology and geriatrics",
+      "volume": "154",
+      "issue": "",
+      "pages": "106516",
+      "doi": "10.1016/j.archger.2026.106516",
       "topic": "ortho",
       "auto": true
     },
@@ -1452,63 +1540,6 @@
       "doi": "10.1016/j.cmpb.2026.109655",
       "topic": "risk",
       "gist": "Μοντέλο βαθιάς μάθησης σε δεδομένα υπερήχων REMS (3.510 συμμετέχοντες) διέκρινε άτομα σε κίνδυνο κατάγματος με περίπου 80% ευαισθησία και ειδικότητα."
-    },
-    {
-      "id": "42800124",
-      "date": "2026-09-23",
-      "year": "2027",
-      "title": "Population-based appendicular skeletal muscle mass equation: Weak association between predicted and bioimpedance-derived changes during stroke and hip-fracture rehabilitation.",
-      "authors": [
-        "Yoshimura, Y.",
-        "Hikuma, M.",
-        "Matsumoto, A.",
-        "Akasaki, S.",
-        "Yoneda, K.",
-        "Nagano, F."
-      ],
-      "journal": "Archives of Gerontology and Geriatrics",
-      "volume": "152",
-      "issue": "",
-      "pages": "106423",
-      "doi": "10.1016/j.archger.2026.106423",
-      "topic": "rehab",
-      "gist": "Σε ασθενείς αποκατάστασης μετά από ΑΕΕ (n=554) και κάταγμα ισχίου (n=296), οι αλλαγές μυϊκής μάζας από εξίσωση πρόβλεψης συσχετίστηκαν ασθενώς με τη βιοεμπέδηση (r≈0,2)."
-    },
-    {
-      "id": "43039515",
-      "date": "2026-09-21",
-      "year": "2027",
-      "title": "Emergency department management of geriatric trauma and falls.",
-      "authors": [
-        "Perelman, S. E.",
-        "Selman, K.",
-        "Liu, S. W."
-      ],
-      "journal": "Emergency Medicine Clinics of North America",
-      "volume": "45",
-      "issue": "1",
-      "pages": "179–194",
-      "doi": "10.1016/j.emc.2026.07.005",
-      "topic": "ortho",
-      "gist": "Ανασκόπηση: η ευθραυστότητα προβλέπει τα αποτελέσματα καλύτερα από την ηλικία· οφέλη από ολιστική γηριατρική εκτίμηση, πολυεπιστημονική φροντίδα και ειδικά μονοπάτια γηριατρικής κάκωσης στα ΤΕΠ."
-    },
-    {
-      "id": "43039512",
-      "date": "2026-09-21",
-      "year": "2027",
-      "title": "Nerve blocks for traumatic injuries.",
-      "authors": [
-        "Chilstrom, M.",
-        "Nagdev, A.",
-        "Yetter, E."
-      ],
-      "journal": "Emergency Medicine Clinics of North America",
-      "volume": "45",
-      "issue": "1",
-      "pages": "141–162",
-      "doi": "10.1016/j.emc.2026.07.010",
-      "topic": "pain",
-      "gist": "Ανασκόπηση: οι υπερηχοκαθοδηγούμενοι αποκλεισμοί νεύρων (π.χ. περιτονίας λαγονίου σε κάταγμα ισχίου) δίνουν αναλγησία με λιγότερα οπιοειδή και μειώνουν τον κίνδυνο παραληρήματος."
     }
   ],
   "events": [
