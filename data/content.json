@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:09:58.827Z",
+  "updatedAt": "2026-12-25T11:57:58.324Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -241,6 +241,26 @@
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
       "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43238632",
+      "date": "2026-12-25",
+      "year": "2026",
+      "title": "Knowledge, Beliefs, and Perceptions of Osteoporosis Do Not Improve After Major Non-Vertebral Fractures: A Three-Group Survey of French Postmenopausal Women.",
+      "authors": [
+        "Boutard, H.",
+        "Conrozier, T.",
+        "Wiget, A.",
+        "Balblanc, J. C.",
+        "Lohse, A."
+      ],
+      "journal": "Geriatrics (Basel, Switzerland)",
+      "volume": "11",
+      "issue": "6",
+      "pages": "",
+      "doi": "10.3390/geriatrics11060185",
+      "topic": "risk",
       "auto": true
     },
     {
@@ -1519,31 +1539,6 @@
       "pages": "",
       "doi": "10.1093/ageing/afag354",
       "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43112120",
-      "date": "2026-11-30",
-      "year": "2026",
-      "title": "Bisphosphonate use and mortality among Korean women with osteoporosis: A nationwide cohort study.",
-      "authors": [
-        "Park, J. M.",
-        "Kim, M.",
-        "Lee, J. W.",
-        "Kim, K. Y.",
-        "Shin, J.",
-        "Han, K.",
-        "Kim, Y. S.",
-        "Park, Y. C.",
-        "Kim, Y.",
-        "Kim, B. T."
-      ],
-      "journal": "Medicine",
-      "volume": "105",
-      "issue": "48",
-      "pages": "e51731",
-      "doi": "10.1097/MD.0000000000051731",
-      "topic": "risk",
       "auto": true
     }
   ],
