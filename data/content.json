@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:57:58.324Z",
+  "updatedAt": "2026-12-26T11:28:20.310Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -241,6 +241,45 @@
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
       "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43241637",
+      "date": "2026-12-26",
+      "year": "2026",
+      "title": "Functional recovery potential in fit older adults with hip fracture: a nationwide registry-based cohort study.",
+      "authors": [
+        "Brunink, E. M.",
+        "Achterberg, W. P.",
+        "van Dam van Isselt, E. F.",
+        "Hegeman, J. H.",
+        "Willems, H. C."
+      ],
+      "journal": "Injury",
+      "volume": "58",
+      "issue": "2",
+      "pages": "114022",
+      "doi": "10.1016/j.injury.2026.114022",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43241454",
+      "date": "2026-12-26",
+      "year": "2026",
+      "title": "Muscle ultrasound and functioning across adult rehabilitation populations: a narrative review.",
+      "authors": [
+        "Abdulsalam, A. J.",
+        "Shehab, D.",
+        "Aldhafiri, A.",
+        "Özçakar, L."
+      ],
+      "journal": "Medical ultrasonography",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.11152/mu-4666",
+      "topic": "rehab",
       "auto": true
     },
     {
@@ -1494,50 +1533,6 @@
       "issue": "12",
       "pages": "3366-3374",
       "doi": "10.12669/pjms.42.12.16378",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43215707",
-      "date": "2026-12-01",
-      "year": "2026",
-      "title": "Abstract Supplement: Public Health.",
-      "authors": [
-        "Liao, Y. C.",
-        "Tsai, C. T.",
-        "Chien, W. C.",
-        "Wang, K. Y."
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "volume": "22 Suppl 6",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1002/alz71970_003968",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43144584",
-      "date": "2026-11-30",
-      "year": "2026",
-      "title": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network.",
-      "authors": [
-        "Penfold, R. S.",
-        "Merriman, N. A.",
-        "Khor, H. M.",
-        "Hertz, K.",
-        "Dinamarca-Montecinos, J. L.",
-        "McGlasson, R.",
-        "Close, J. C. T.",
-        "Ojeda-Thies, C.",
-        "MacLullich, A. M. J.",
-        "Johansen, A."
-      ],
-      "journal": "Age and ageing",
-      "volume": "55",
-      "issue": "12",
-      "pages": "",
-      "doi": "10.1093/ageing/afag354",
       "topic": "ortho",
       "auto": true
     }
