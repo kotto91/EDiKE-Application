@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:37:19.928Z",
+  "updatedAt": "2026-12-28T13:56:46.192Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -240,6 +240,29 @@
       "issue": "1",
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43244286",
+      "date": "2026-12-28",
+      "year": "2026",
+      "title": "A pharmacist-led quality improvement initiative to increase antifracture medication prescribing following fragility hip fracture.",
+      "authors": [
+        "Silverstein, W. K.",
+        "Cantor, N.",
+        "Silverman, M.",
+        "Do, J.",
+        "Fan-Lun, C.",
+        "Zipursky, J. S.",
+        "Yee, A. J. M.",
+        "Shadowitz, S. B."
+      ],
+      "journal": "Journal of hospital medicine",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1002/jhm.70589",
       "topic": "ortho",
       "auto": true
     },
@@ -1513,26 +1536,6 @@
       "issue": "4",
       "pages": "",
       "doi": "10.1111/ajag.70261",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43180705",
-      "date": "2026-12-01",
-      "year": "2026",
-      "title": "Efficacy of acupressure combined with medicated bamboo cupping on muscle strength recovery in elderly patients after hip fracture.",
-      "authors": [
-        "Geng, X.",
-        "Yin, W.",
-        "Xu, D.",
-        "Zhang, Z.",
-        "Wang, Y."
-      ],
-      "journal": "Pakistan journal of medical sciences",
-      "volume": "42",
-      "issue": "12",
-      "pages": "3366-3374",
-      "doi": "10.12669/pjms.42.12.16378",
       "topic": "ortho",
       "auto": true
     }
