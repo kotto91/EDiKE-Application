@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:56:46.192Z",
+  "updatedAt": "2026-12-29T13:20:18.429Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -241,6 +241,51 @@
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
       "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43248322",
+      "date": "2026-12-29",
+      "year": "2026",
+      "title": "Thyroid-related skeletal fragility across treatment and recovery.",
+      "authors": [
+        "Mo, X.",
+        "Chen, W.",
+        "Zhong, M.",
+        "Pan, J.",
+        "Yu, T.",
+        "Su, Z.",
+        "Liang, Y.",
+        "Huang, W."
+      ],
+      "journal": "Frontiers in endocrinology",
+      "volume": "17",
+      "issue": "",
+      "pages": "2029556",
+      "doi": "10.3389/fendo.2026.2029556",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43247876",
+      "date": "2026-12-29",
+      "year": "2026",
+      "title": "Latent profiles of psychological distress and perceived fracture risk in patients with fragility fractures and associated factors: a cross-sectional study.",
+      "authors": [
+        "Zhang, C.",
+        "Lin, H.",
+        "Hou, Y.",
+        "Guo, L.",
+        "Chen, X.",
+        "Zhang, M.",
+        "Gao, Y."
+      ],
+      "journal": "Frontiers in psychology",
+      "volume": "17",
+      "issue": "",
+      "pages": "1976199",
+      "doi": "10.3389/fpsyg.2026.1976199",
+      "topic": "risk",
       "auto": true
     },
     {
@@ -1498,44 +1543,6 @@
       "issue": "12",
       "pages": "113844",
       "doi": "10.1016/j.injury.2026.113844",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43192353",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Developed for the community, tested in the ward: Population-based muscle-mass equations and the question of setting.",
-      "authors": [
-        "Lai, H. Y.",
-        "Hsiao, F. Y."
-      ],
-      "journal": "Archives of gerontology and geriatrics",
-      "volume": "154",
-      "issue": "",
-      "pages": "106509",
-      "doi": "10.1016/j.archger.2026.106509",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43191424",
-      "date": "2026-12-01",
-      "year": "2026",
-      "title": "Mapping the Elements and Outcome Measures of Studies on Early Supported Discharge for Patients With Low-Trauma Hip Fracture: A Scoping Review.",
-      "authors": [
-        "Devereux, R.",
-        "Chróinín, D. N.",
-        "Bui, T. A.",
-        "Hong, S.",
-        "Massey, S.",
-        "Naylor, J. M."
-      ],
-      "journal": "Australasian journal on ageing",
-      "volume": "45",
-      "issue": "4",
-      "pages": "",
-      "doi": "10.1111/ajag.70261",
       "topic": "ortho",
       "auto": true
     }
