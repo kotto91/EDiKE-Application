@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:20:18.429Z",
+  "updatedAt": "2026-12-30T12:35:17.843Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -244,6 +244,73 @@
       "auto": true
     },
     {
+      "id": "43250573",
+      "date": "2026-12-30",
+      "year": "2026",
+      "title": "Identifying barriers and implementation strategies for nerve block use in geriatric hip fractures in the emergency department: A mixed-methods study.",
+      "authors": [
+        "Lew, V.",
+        "Zanaboni, A.",
+        "Blustein, E.",
+        "Maxwell, N.",
+        "Kane, D.",
+        "Theodoro, D.",
+        "Ablordeppey, E."
+      ],
+      "journal": "The American journal of emergency medicine",
+      "volume": "113",
+      "issue": "",
+      "pages": "43-50",
+      "doi": "10.1016/j.ajem.2026.12.005",
+      "topic": "pain",
+      "auto": true
+    },
+    {
+      "id": "43255816",
+      "date": "2026-12-30",
+      "year": "2026",
+      "title": "Warming the vulnerable brain: intraoperative thermal stability and perioperative neurocognitive disorders in frail older adults undergoing major non-cardiac surgery.",
+      "authors": [
+        "Wu, Y.",
+        "Wang, G.",
+        "Yang, D.",
+        "Li, L.",
+        "Liu, Q.",
+        "Wang, J.",
+        "Gao, Y."
+      ],
+      "journal": "Frontiers in aging neuroscience",
+      "volume": "18",
+      "issue": "",
+      "pages": "2015291",
+      "doi": "10.3389/fnagi.2026.2015291",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43255606",
+      "date": "2026-12-30",
+      "year": "2026",
+      "title": "Development of machine learning-based prediction models for early postoperative kinesiophobia in older patients after hip fracture surgery.",
+      "authors": [
+        "Li, Q.",
+        "Xu, Y.",
+        "Jin, C.",
+        "Hua, M.",
+        "Tang, Y.",
+        "Yan, X.",
+        "Xu, S.",
+        "Zhang, C."
+      ],
+      "journal": "Frontiers in public health",
+      "volume": "14",
+      "issue": "",
+      "pages": "1875441",
+      "doi": "10.3389/fpubh.2026.1875441",
+      "topic": "risk",
+      "auto": true
+    },
+    {
       "id": "43248322",
       "date": "2026-12-29",
       "year": "2026",
@@ -286,6 +353,27 @@
       "pages": "1976199",
       "doi": "10.3389/fpsyg.2026.1976199",
       "topic": "risk",
+      "auto": true
+    },
+    {
+      "id": "43255073",
+      "date": "2026-12-29",
+      "year": "2026",
+      "title": "Minute Zero point-of-care ultrasound is associated with frequent changes in perioperative management and shorter postoperative length of stay after delayed femoral neck fracture surgery: a retrospective cohort study.",
+      "authors": [
+        "Segura-Grau, E.",
+        "Dinis, I.",
+        "Ferros, C. E. S.",
+        "Pereira, S.",
+        "Cabral, J.",
+        "Segura Grau, A."
+      ],
+      "journal": "Anaesthesiology intensive therapy",
+      "volume": "58",
+      "issue": "1",
+      "pages": "264-273",
+      "doi": "10.5114/ait/242881",
+      "topic": "ortho",
       "auto": true
     },
     {
@@ -1471,78 +1559,6 @@
       "issue": "6",
       "pages": "1129-1139",
       "doi": "10.1007/s11154-026-10095-w",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "42987451",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Incidence, Temporal Trends, and Associated Characteristics of Hip Fracture in Long-Term Care Residents: A Population-Based Cohort Study in British Columbia.",
-      "authors": [
-        "Muhammad, O.",
-        "Whiting, S. J.",
-        "Rostami, M.",
-        "Feng, C."
-      ],
-      "journal": "Journal of the American Medical Directors Association",
-      "volume": "27",
-      "issue": "12",
-      "pages": "106513",
-      "doi": "10.1016/j.jamda.2026.106513",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "42967398",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Variations in hip fracture management at trauma vs. non-trauma centers.",
-      "authors": [
-        "Harris, B.",
-        "Benson, E."
-      ],
-      "journal": "Injury",
-      "volume": "57",
-      "issue": "12",
-      "pages": "113852",
-      "doi": "10.1016/j.injury.2026.113852",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "42967397",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Segmental phase angle as predictor of activities of daily living and muscle health in patients with osteoporotic fracture A retrospective cohort study.",
-      "authors": [
-        "Ito, Y.",
-        "Yoshimura, Y.",
-        "Nagano, F.",
-        "Matsumoto, A."
-      ],
-      "journal": "Injury",
-      "volume": "57",
-      "issue": "12",
-      "pages": "113833",
-      "doi": "10.1016/j.injury.2026.113833",
-      "topic": "risk",
-      "auto": true
-    },
-    {
-      "id": "42966669",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Integrating medical psychology into long-term trauma care for older adults.",
-      "authors": [
-        "Toding, N.",
-        "Paembonan, Y."
-      ],
-      "journal": "Injury",
-      "volume": "57",
-      "issue": "12",
-      "pages": "113844",
-      "doi": "10.1016/j.injury.2026.113844",
       "topic": "ortho",
       "auto": true
     }
