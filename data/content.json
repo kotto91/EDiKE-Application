@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:35:17.843Z",
+  "updatedAt": "2026-12-31T12:53:48.614Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -241,6 +241,46 @@
       "pages": "407-419",
       "doi": "10.7417/CT.2027.1545",
       "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43257552",
+      "date": "2026-12-31",
+      "year": "2026",
+      "title": "Time at Home After Hospitalization: Development of a Risk Score for Older Adults.",
+      "authors": [
+        "Shi, S.",
+        "Xu, K.",
+        "Pritchard, K.",
+        "Bean, J. F.",
+        "Kim, D. H."
+      ],
+      "journal": "Journal of the American Geriatrics Society",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1111/jgs.70932",
+      "topic": "risk",
+      "auto": true
+    },
+    {
+      "id": "43257440",
+      "date": "2026-12-31",
+      "year": "2026",
+      "title": "Thromboelastography and Caprini Score for Predicting Postoperative Deep Vein Thrombosis After Hip Fracture Surgery in Older Adults.",
+      "authors": [
+        "Wang, Z.",
+        "Ye, L.",
+        "He, S.",
+        "Gan, L.",
+        "Song, H."
+      ],
+      "journal": "Journal of visualized experiments : JoVE",
+      "volume": "",
+      "issue": "238",
+      "pages": "",
+      "doi": "10.3791/75222",
+      "topic": "risk",
       "auto": true
     },
     {
@@ -1513,52 +1553,6 @@
       "issue": "",
       "pages": "175674",
       "doi": "10.52965/001c.175674",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43034040",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Effectiveness and safety of lumbar erector spinae plane block versus no locoregional block in hip surgery: A randomized controlled trial.",
-      "authors": [
-        "García-Reza, L.",
-        "Pereira Loureiro, J.",
-        "Rivadulla Brey, J.",
-        "Raposeiras-Roubín, S.",
-        "Aguayo Arjona, J.",
-        "Pereira Loureiro, M."
-      ],
-      "journal": "Revista espanola de anestesiologia y reanimacion",
-      "volume": "73",
-      "issue": "10",
-      "pages": "502232",
-      "doi": "10.1016/j.redare.2026.502232",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43004130",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Clinical role, biomechanical aspects, and barriers to the use of hip protectors in fracture prevention: insights from an Italian Delphi consensus panel.",
-      "authors": [
-        "Giustina, A.",
-        "Camozzi, V.",
-        "Doga, M.",
-        "Lavalle, S.",
-        "Napoli, N.",
-        "Nuti, R.",
-        "Sinigaglia, L.",
-        "Anghileri, M.",
-        "Giustina, A.",
-        "Pegreffi, F."
-      ],
-      "journal": "Reviews in endocrine & metabolic disorders",
-      "volume": "27",
-      "issue": "6",
-      "pages": "1129-1139",
-      "doi": "10.1007/s11154-026-10095-w",
       "topic": "ortho",
       "auto": true
     }
