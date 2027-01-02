@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:26:40.315Z",
+  "updatedAt": "2027-01-02T11:58:05.976Z",
   "excludedPmids": [
     "42811181",
     "43008640",
@@ -252,6 +252,84 @@
       "issue": "1",
       "pages": "",
       "doi": "10.1111/tct.70580",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43265649",
+      "date": "2027-01-02",
+      "year": "2027",
+      "title": "A review of key trauma studies impacting clinical practice.",
+      "authors": [
+        "Cannada, L.",
+        "Adams, J."
+      ],
+      "journal": "Bone & joint open",
+      "volume": "8",
+      "issue": "1",
+      "pages": "3-6",
+      "doi": "10.1302/2633-1462.81.BJO-2026-0321.R1",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43265273",
+      "date": "2027-01-02",
+      "year": "2026",
+      "title": "Missed Opportunities for Secondary Prevention after Fragility Hip Fracture in a Brazilian Tertiary Teaching Hospital: A Retrospective Study.",
+      "authors": [
+        "Spricigo, D.",
+        "Taha, C.",
+        "Adame, A. P."
+      ],
+      "journal": "Revista brasileira de ortopedia",
+      "volume": "61",
+      "issue": "6",
+      "pages": "s00461830201",
+      "doi": "10.1055/s-0046-1830201",
+      "topic": "ortho",
+      "auto": true
+    },
+    {
+      "id": "43266516",
+      "date": "2027-01-02",
+      "year": "2026",
+      "title": "Recognition of fragility fractures and attitudes toward osteoporosis screening among adults younger than 65 years.",
+      "authors": [
+        "Ma, D.",
+        "Nichols, E.",
+        "Viswanath, O.",
+        "Ganti, L."
+      ],
+      "journal": "Orthopedic reviews",
+      "volume": "18",
+      "issue": "",
+      "pages": "177988",
+      "doi": "10.52965/001c.177988",
+      "topic": "risk",
+      "auto": true
+    },
+    {
+      "id": "43264694",
+      "date": "2027-01-02",
+      "year": "2026",
+      "title": "Neurofilament light chain as a candidate biomarker of delirium in older adults: a systematic review with exploratory meta-analysis.",
+      "authors": [
+        "da Silva, R. O.",
+        "Neto, M. L.",
+        "Silva, L. L.",
+        "Nunes, J. P. A.",
+        "Alencar, A. L. C.",
+        "Gomes, P. V. A.",
+        "Meira, O. T.",
+        "LaBuzetta, J. N.",
+        "Schlachetzki, J. C. M."
+      ],
+      "journal": "Frontiers in aging neuroscience",
+      "volume": "18",
+      "issue": "",
+      "pages": "1967213",
+      "doi": "10.3389/fnagi.2026.1967213",
       "topic": "ortho",
       "auto": true
     },
@@ -1509,94 +1587,6 @@
       "pages": "1587-1591",
       "doi": "10.1302/2633-1462.712.BJO-2026-0214.R1",
       "topic": "rehab",
-      "auto": true
-    },
-    {
-      "id": "43172135",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Rare Bone Health ECHO Case Report: New Diagnosis of PLS3 X-linked Osteoporosis in a Young Man with Severe Osteoporosis.",
-      "authors": [
-        "D'Annibale, D. A.",
-        "Vennelaganti, N.",
-        "Shah, N.",
-        "Osorio, J. A.",
-        "Ekanayake, P."
-      ],
-      "journal": "Journal of clinical densitometry : the official journal of the International Society for Clinical Densitometry",
-      "volume": "30",
-      "issue": "1",
-      "pages": "101804",
-      "doi": "10.1016/j.jocd.2026.101804",
-      "topic": "risk",
-      "auto": true
-    },
-    {
-      "id": "43129517",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Hip Surgery in Geriatric Patients Using Suprainguinal Fascia Iliaca Block as Primary Anaesthesia: A Case Series.",
-      "authors": [
-        "Schaefer, A.",
-        "Schorer, R."
-      ],
-      "journal": "Case reports in anesthesiology",
-      "volume": "2026",
-      "issue": "",
-      "pages": "3859500",
-      "doi": "10.1155/cria/3859500",
-      "topic": "ortho",
-      "auto": true
-    },
-    {
-      "id": "43127806",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "GLP-1 Receptor Agonist Initiation and Fragility Fracture Risk: A Risk-Set Matched and Overlap-Weighted Study.",
-      "authors": [
-        "Wiener, J. M.",
-        "Hamad, C. D.",
-        "Golzar, A.",
-        "Henein, C.",
-        "Kittredge, A. P.",
-        "Mehany, J. A.",
-        "Su, G.",
-        "Chun, R. F.",
-        "Sheppard, T. K.",
-        "Kaelber, D. C.",
-        "Chan, L. C.",
-        "Yeaman, M. R.",
-        "Adams, J. S.",
-        "Bernthal, N. M.",
-        "Sheppard, W. L."
-      ],
-      "journal": "Diabetes, obesity & metabolism",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1111/dom.71594",
-      "topic": "risk",
-      "auto": true
-    },
-    {
-      "id": "43144193",
-      "date": "2026-12-16",
-      "year": "2026",
-      "title": "Perineural Compound Betamethasone at 3.5 mg or 7 mg versus Ropivacaine Alone for Suprainguinal Fascia Iliaca Block in Older Adults Undergoing Hip Hemiarthroplasty: A Three-Arm Randomized Controlled Trial.",
-      "authors": [
-        "Miao, F.",
-        "Liu, Z.",
-        "Su, D.",
-        "Ma, R.",
-        "Zhou, Y.",
-        "Wang, K."
-      ],
-      "journal": "Journal of pain research",
-      "volume": "19",
-      "issue": "",
-      "pages": "658187",
-      "doi": "10.2147/JPR.S658187",
-      "topic": "ortho",
       "auto": true
     }
   ],
